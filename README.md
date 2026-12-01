@@ -24,6 +24,7 @@ Producing a working application is a useful outcome, but learning about the deve
 | 6 November 2026 | [Further exploration](journal/2026-11-06-2.md) |
 | 14 November 2026 | [Verification, bounded tasks and real-world testing](journal/2026-11-14.md) |
 | 27 November 2026 | [Specification evolution and independent verification](journal/2026-11-27.md) |
+| 1 December 2026 | [From specification to useful functionality](journal/2026-12-01.md) |
 
 ## A note on the findings
 
