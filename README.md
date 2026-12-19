@@ -31,6 +31,7 @@ Producing a working application is a useful outcome, but learning about the deve
 | 5 December 2026 | [Accelerating delivery: prioritisation, delegated authority and stakeholder value](journal/2026-12-05.md) |
 | 6 December 2026 | [From feature development to engineering delivery: domain language, feedback and independent assurance](journal/2026-12-06.md) |
 | 12 December 2026 | [Autonomous delivery: moving from supervision to governance](journal/2026-12-12.md) |
+| 19 December 2026 | [From working software to a safely operated service](journal/2026-12-19.md) |
 
 ## A note on the findings
 
